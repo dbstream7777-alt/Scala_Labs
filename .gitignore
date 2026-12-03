@@ -1,0 +1,7 @@
+out/
+target/
+.bsp/
+.metals/
+.idea/
+.vscode/
+*.class
