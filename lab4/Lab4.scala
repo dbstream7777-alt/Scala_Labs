@@ -1,6 +1,3 @@
-// Лабораторна робота №4. Освітня платформа: object, Option, match, вкладені колекції
-// Виконав: Бейзик Дмитро, група 51-291
-
 import scala.util.Random
 
 class Address(private val _country: String, private val _city: String) {
