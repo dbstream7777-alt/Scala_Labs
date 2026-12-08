@@ -1,6 +1,3 @@
-// Лабораторна робота №1. Основи Scala: типи, методи, List, Array, Set
-// Виконав: Бейзик Дмитро, група 51-291
-
 import scala.util.Random
 
 object Lab1 {
