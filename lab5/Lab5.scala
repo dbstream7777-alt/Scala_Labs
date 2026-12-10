@@ -1,6 +1,3 @@
-// Лабораторна робота №5. Моделювання освітнього процесу та токеноміки університету
-// Виконав: Бейзик Дмитро, група 51-291
-
 import scala.util.Random
 
 class Address(private val _country: String, private val _city: String) {
